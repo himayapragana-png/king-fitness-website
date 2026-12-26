@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exercise Tutorial - KING FITNESS</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <nav>
+        <h2>KING FITNESS</h2>
+        <a href="workouts.html">BACK TO WORKOUTS</a>
+    </nav>
+
+    <main class="exercise-page">
+
+        <h1 id="exercise-title">EXERCISE</h1>
+
+        <div class="video-section">
+            <h2>WATCH THE TUTORIAL</h2>
+
+            <iframe id="tutorial-video"
+                src=""
+                title="Exercise Tutorial"
+                allowfullscreen>
+            </iframe>
+
+            <p id="video-note"></p>
+        </div>
+
+        <section class="info-card">
+            <h2>HOW TO PERFORM</h2>
+            <p id="exercise-instructions"></p>
+
+            <h2>COMMON MISTAKES</h2>
+            <p id="exercise-mistakes"></p>
+
+            <h2>SAFETY TIPS</h2>
+            <p>Use comfortable movements, maintain control
+                and stop if you experience pain.</p>
+        </section>
+
+        <button id="complete-button" onclick="completeExercise()">
+            MARK AS COMPLETED
+        </button>
+
+        <p id="completion-message"></p>
+
+    </main>
+
+</body>
+</html>

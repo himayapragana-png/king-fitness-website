@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard - KING FITNESS</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <nav>
+        <h2>KING FITNESS</h2>
+        <button onclick="logout()">LOGOUT</button>
+    </nav>
+
+    <main class="dashboard">
+        <h1>WELCOME TO KING FITNESS</h1>
+        <p>Choose your workout category</p>
+
+        <input type="text" id="workout-search"
+            placeholder="Search workout categories...">
+
+        <div class="workouts">
+
+    <div class="workout-card" data-category="FULL BODY">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600" alt="Full Body">
+        <h3>FULL BODY</h3>
+    </div>
+
+    <div class="workout-card" data-category="CHEST">
+        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600" alt="Chest">
+        <h3>CHEST</h3>
+    </div>
+
+    <div class="workout-card" data-category="LEGS">
+        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600" alt="Legs">
+        <h3>LEGS</h3>
+    </div>
+
+    <div class="workout-card" data-category="BACK">
+        <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=600" alt="Back">
+        <h3>BACK</h3>
+    </div>
+
+    <div class="workout-card" data-category="SHOULDERS">
+        <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=600" alt="Shoulders">
+        <h3>SHOULDERS</h3>
+    </div>
+
+    <div class="workout-card" data-category="ARMS">
+        <img src="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?w=600" alt="Arms">
+        <h3>ARMS</h3>
+    </div>
+
+    <div class="workout-card" data-category="CORE">
+        <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?w=600" alt="Core">
+        <h3>CORE</h3>
+    </div>
+
+    <div class="workout-card" data-category="CARDIO">
+        <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?w=600" alt="Cardio">
+        <h3>CARDIO</h3>
+    </div>
+
+</div>
+
+        <section class="activity">
+            <h2>YOUR ACTIVITY</h2>
+            <p>Exercises completed:
+                <span id="completed-count">0</span>
+            </p>
+        </section>
+
+        <section class="timer-section">
+            <h2>WORKOUT TIMER</h2>
+            <h1 id="timer">00:00</h1>
+            <button onclick="startTimer()">START</button>
+            <button onclick="pauseTimer()">PAUSE</button>
+            <button onclick="resetTimer()">RESET</button>
+        </section>
+    </main>
+
+</body>
+</html>

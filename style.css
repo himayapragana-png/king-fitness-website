@@ -1,0 +1,231 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #080808;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+h1, h2, h3 {
+    color: #D6AD3B;
+}
+
+p {
+    color: #dddddd;
+    line-height: 1.6;
+}
+
+a {
+    color: #D6AD3B;
+    text-decoration: none;
+}
+
+button, .main-button {
+    background-color: #D6AD3B;
+    color: black;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    display: inline-block;
+    margin: 5px;
+}
+
+button:hover, .main-button:hover {
+    background-color: #f1d16b;
+}
+
+.welcome {
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 30px;
+}
+
+.welcome img {
+    width: 400px;
+    max-width: 90%;
+}
+
+.welcome h1 {
+    font-size: 45px;
+}
+
+.welcome p {
+    letter-spacing: 3px;
+}
+
+.form-container {
+    width: 400px;
+    max-width: 90%;
+    margin: 80px auto;
+    padding: 30px;
+    text-align: center;
+    background-color: #171717;
+    border: 1px solid #D6AD3B;
+    border-radius: 12px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    margin: 12px 0;
+    background-color: #242424;
+    color: white;
+    border: 1px solid #D6AD3B;
+    border-radius: 6px;
+}
+
+.form-container button {
+    width: 100%;
+    margin: 15px 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 35px;
+    background-color: #171717;
+    border-bottom: 1px solid #D6AD3B;
+}
+
+nav h2 {
+    margin: 0;
+}
+
+.dashboard {
+    text-align: center;
+    padding: 35px;
+}
+
+.workouts {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin: 35px auto;
+    max-width: 1100px;
+}
+
+.workout-card {
+    position: relative;
+    height: 230px;
+    overflow: hidden;
+    border: 2px solid #D6AD3B;
+    border-radius: 12px;
+    cursor: pointer;
+    background: #191919;
+}
+
+.workout-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s;
+}
+
+.workout-card h3 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    margin: 0;
+    padding: 15px;
+    text-align: center;
+    color: #D6AD3B;
+    background: rgba(0, 0, 0, 0.75);
+}
+
+.workout-card:hover img {
+    transform: scale(1.1);
+}
+
+.activity, .timer-section, .info-card {
+    background-color: #191919;
+    border: 1px solid #D6AD3B;
+    border-radius: 12px;
+    padding: 25px;
+    max-width: 700px;
+    margin: 30px auto;
+}
+
+.exercise-page {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.video-section {
+    max-width: 750px;
+    margin: 30px auto;
+}
+
+.video-section iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 2px solid #D6AD3B;
+    border-radius: 12px;
+}
+
+.info-card {
+    text-align: left;
+}
+
+#timer {
+    font-size: 45px;
+}
+
+@media (max-width: 800px) {
+    .workouts {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    nav {
+        padding: 15px;
+    }
+}
+
+@media (max-width: 500px) {
+    .workouts {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome h1 {
+        font-size: 32px;
+    }
+
+    .dashboard {
+        padding: 20px;
+    }
+}
+.exercise-card {
+    background: #191919;
+    border: 2px solid #D6AD3B;
+    border-radius: 12px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.exercise-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.exercise-card h3 {
+    color: #D6AD3B;
+    padding: 5px 10px;
+}
+
+.exercise-card p {
+    color: white;
+}
+
+.exercise-card:hover {
+    transform: translateY(-5px);
+    background: #303030;
+}
